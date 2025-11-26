@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQ Accordion Widget</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body bgcolor="#faa18f">
+  <main class="container">
+    <h1>FAQ</h1>
+
+     <div class="faq-search">
+      <label for="faqSearch" class="sr-only">Search FAQs</label>
+      <input id="faqSearch" type="search" placeholder="Search FAQs..." />
+    </div>
+
+    <section id="faqAccordion" class="faq-accordion" aria-labelledby="faqHeading">
+      <div class="faq-item">
+        <h3 class="faq-header">
+          <button class="faq-toggle" aria-expanded="false" aria-controls="panel-1" id="faq-1">
+            What is this project about?
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </h3>
+        <div id="panel-1" class="faq-panel" role="region" aria-labelledby="faq-1" hidden>
+          <div class="panel-inner">
+            <p>This is a small accessible FAQ accordion component built with HTML, CSS and vanilla JavaScript.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <h3 class="faq-header">
+          <button class="faq-toggle" aria-expanded="false" aria-controls="panel-2" id="faq-2">
+            How do I add more items?
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </h3>
+        <div id="panel-2" class="faq-panel" role="region" aria-labelledby="faq-2" hidden>
+          <div class="panel-inner">
+            <p>Duplicate the `.faq-item` block and adjust the IDs for `aria-controls` and `aria-labelledby`.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <h3 class="faq-header">
+          <button class="faq-toggle" aria-expanded="false" aria-controls="panel-3" id="faq-3">
+            Is it keyboard accessible?
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </h3>
+        <div id="panel-3" class="faq-panel" role="region" aria-labelledby="faq-3" hidden>
+          <div class="panel-inner">
+            <p>Yes — supports Enter/Space to toggle; Up/Down/Home/End to move between headers.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
